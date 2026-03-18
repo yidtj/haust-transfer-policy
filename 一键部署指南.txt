@@ -1,0 +1,59 @@
+河南科技大学转专业政策网站 - 一键部署指南
+
+📌 您的信息：
+- GitHub邮箱：2807397655@qq.com
+- 建议密码：Fj061023（请勿在公开场合使用）
+- 建议仓库名：haust-transfer-policy
+
+🚀 最简部署步骤：
+
+第一步：创建GitHub仓库
+1. 访问 https://github.com
+2. 登录（账号：2807397655@qq.com）
+3. 点击右上角 + → New repository
+4. 输入：haust-transfer-policy
+5. 点击 Create repository
+
+第二步：上传文件
+1. 在新建的仓库页面
+2. 点击 "uploading an existing file"
+3. 选择本文件夹所有文件（拖拽进去）
+4. 点击 Commit changes
+
+第三步：开启网站
+1. 仓库页面点击 Settings
+2. 左侧点击 Pages
+3. Branch选择：main
+4. 点击 Save
+
+第四步：访问网站
+等待1分钟，访问：
+https://2807397655.github.io/hust-transfer-policy
+
+🎯 您的网站地址将是：
+https://2807397655.github.io/hust-transfer-policy
+
+📱 手机也能访问，完全响应式设计！
+
+🔧 如果遇到问题：
+1. 确保仓库是 Public（公开）
+2. 确保上传了 index.html 文件
+3. 等待几分钟再刷新
+
+✅ 完成部署后：
+1. 网站已上线，可被搜索引擎找到
+2. 所有政策信息已保存到服务器
+3. 您获得了永久的网站地址
+4. 完全免费，无需维护
+
+💡 提示：
+- 建议将密码改为更复杂的密码
+- 可以绑定自定义域名（如 haust-transfer.com）
+- 每年3月记得更新政策内容
+
+📞 需要帮助？
+1. 查看文件夹中的 GITHUB_DEPLOY_GUIDE.md
+2. 或运行 deploy-to-github.bat 脚本
+
+🎉 祝您部署顺利！
+网站已准备就绪，等待您的部署！

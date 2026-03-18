@@ -1,0 +1,34 @@
+{
+  "name": "haust-transfer-policy-website",
+  "version": "1.0.0",
+  "description": "河南科技大学转专业政策信息网站 - 提供近3年转专业政策、申请流程、学院要求等详细信息",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "河南科技大学",
+    "转专业",
+    "政策",
+    "大学",
+    "教育",
+    "学生服务"
+  ],
+  "author": "河南科技大学转专业政策网站",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/hust-transfer-policy-website"
+  },
+  "bugs": {
+    "url": "https://github.com/example/hust-transfer-policy-website/issues"
+  },
+  "homepage": "https://your-domain.com",
+  "dependencies": {},
+  "devDependencies": {}
+}
